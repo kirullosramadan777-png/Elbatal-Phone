@@ -1,2 +1,0 @@
-# Elbatal-Phone
-Mobile services 
